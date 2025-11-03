@@ -1,0 +1,25 @@
+pipeline {
+    agent any
+    
+    triggers {
+        // Run every day at 6 PM
+        cron('0 18 * * *')
+    }
+
+    stages {
+        stage('Build with Ant') {
+            steps {
+                echo 'Starting Ant Build...'
+                // Run Ant build
+                bat 'ant build'
+            }
+        }
+    }
+}
+git 
+url
+none
+build perio sched h/5* ****
+build steps invoke ant
+ant version
+target clean complie package 
